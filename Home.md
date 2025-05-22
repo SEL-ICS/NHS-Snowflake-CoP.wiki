@@ -26,5 +26,5 @@ Whether you're troubleshooting, exploring new features, or just curious, the doc
 ***
 
 ### Contents
-* [Snowsight](.../Snowsight)
+* [Snowsight](../wiki/Snowsight)
 * Snowflake SQL
