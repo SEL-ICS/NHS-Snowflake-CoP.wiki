@@ -9,8 +9,9 @@ This wiki is your go-to resource for all things Snowflake SQL within the NHS Int
 
 Our goal is to foster collaboration, share knowledge, and support each other in making the most of Snowflake's powerful data platform.
 
-❄️ Snowflake Documentation
-It's important to note that the the official Snowflake Documentation is an essential resource that we encourage everyone to use regularly. The pages in this wiki will not go over or repeat the same content. 
+### ❄️ Snowflake Documentation
+
+It's important to note that the the official [Snowflake Documentation](https://docs.snowflake.com/en/) is an essential resource that we encourage everyone to use regularly. The pages in this wiki will not go over or repeat the same content. 
 
 The Snowflake documentation offers:
 
@@ -24,6 +25,6 @@ Whether you're troubleshooting, exploring new features, or just curious, the doc
 
 ***
 
-## Contents
+### Contents
 * [Snowsight](../Snowsight)
 * Snowflake SQL
