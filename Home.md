@@ -9,6 +9,8 @@ This wiki is your go-to resource for all things Snowflake SQL within the NHS Int
 
 Our goal is to foster collaboration, share knowledge, and support each other in making the most of Snowflake's powerful data platform.
 
+So get started on the repo [here](https://github.com/SEL-Analytics-Test/SnowflakeCoP)
+
 ### ❄️ Snowflake Documentation
 
 It's important to note that the the official [Snowflake Documentation](https://docs.snowflake.com/en/) is an essential resource that we encourage everyone to use regularly. The pages in this wiki will not go over or repeat the same content. 
