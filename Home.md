@@ -24,7 +24,3 @@ The Snowflake documentation offers:
 For example, try searching for "shortcuts" to find handy lists of keyboard shortcuts and productivity tips. Whether you're troubleshooting, exploring new features, or just curious, the documentation is a great place to start.
 
 ***
-
-### Contents
-* [Snowsight](../wiki/Snowsight)
-* Snowflake SQL
